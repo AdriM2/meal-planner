@@ -1,0 +1,251 @@
+const menuData = [
+  {
+    time: "7:10 am",
+    title: "Batido de proteína",
+    singleOption: true,
+    options: [
+      {
+        id: "batido",
+        name: "Batido de proteína",
+        ingredients: [
+          { name: "Leche Lala 100", amount: "1 taza" },
+          { name: "Proteína Isopure", amount: "1 scoop" },
+        ],
+      },
+    ],
+  },
+  {
+    time: "Desayuno 8:30 am",
+    title: "Desayuno",
+    options: [
+      {
+        id: "desayuno1",
+        name: "Quesadillas de jamón",
+        ingredients: [
+          { name: "Tortillas de maíz", amount: "2 piezas" },
+          { name: "Jamón de pavo o pechuga de pavo", amount: "2 rebanadas" },
+          { name: "Queso Oaxaca light o panela", amount: "80 g" },
+          { name: "Jitomate", amount: "1 pieza" },
+          { name: "Cebolla", amount: "¼ pieza" },
+          { name: "Cilantro", amount: "al gusto" },
+          { name: "Chile serrano", amount: "1 pieza" },
+          { name: "Gelatina light (polvo)", amount: "½ taza preparada" },
+          { name: "Piña", amount: "½ taza" },
+          { name: "Pepino", amount: "½ pieza" },
+          { name: "Nopal", amount: "1 pieza pequeña" },
+          { name: "Espinacas", amount: "1 puñado" },
+          { name: "Apio", amount: "1 trozo" },
+        ],
+      },
+      {
+        id: "desayuno2",
+        name: "Huevo a la mexicana",
+        ingredients: [
+          { name: "Huevos", amount: "2 piezas" },
+          { name: "Jitomate", amount: "1 pieza" },
+          { name: "Cebolla", amount: "¼ pieza" },
+          { name: "Chile serrano", amount: "1 pieza" },
+          { name: "Aceite", amount: "1 cucharada" },
+          { name: "Tortillas de maíz", amount: "2 piezas" },
+          { name: "Gelatina light (polvo)", amount: "½ taza preparada" },
+          { name: "Piña", amount: "½ taza" },
+          { name: "Pepino", amount: "½ pieza" },
+          { name: "Nopal", amount: "1 pieza pequeña" },
+          { name: "Espinacas", amount: "1 puñado" },
+          { name: "Apio", amount: "1 trozo" },
+        ],
+      },
+      {
+        id: "desayuno3",
+        name: "Sándwich de pollo",
+        ingredients: [
+          { name: "Pan Bimbo cero o integral", amount: "2 rebanadas" },
+          { name: "Pechuga de pollo", amount: "60 g" },
+          { name: "Queso panela", amount: "40 g" },
+          { name: "Aguacate", amount: "⅓ pieza" },
+          { name: "Gelatina light (polvo)", amount: "½ taza preparada" },
+          { name: "Piña", amount: "½ taza" },
+          { name: "Pepino", amount: "½ pieza" },
+          { name: "Nopal", amount: "1 pieza pequeña" },
+          { name: "Espinacas", amount: "1 puñado" },
+          { name: "Apio", amount: "1 trozo" },
+        ],
+      },
+      {
+        id: "desayuno4",
+        name: "Huevo con espinacas",
+        ingredients: [
+          { name: "Huevos", amount: "2 piezas" },
+          { name: "Espinacas", amount: "al gusto" },
+          { name: "Aceite", amount: "1 cucharadita" },
+          { name: "Tortillas de maíz", amount: "2 piezas" },
+          { name: "Gelatina light (polvo)", amount: "½ taza preparada" },
+          { name: "Piña", amount: "½ taza" },
+          { name: "Pepino", amount: "½ pieza" },
+          { name: "Nopal", amount: "1 pieza pequeña" },
+          { name: "Espinacas", amount: "1 puñado" },
+          { name: "Apio", amount: "1 trozo" },
+        ],
+      },
+    ],
+  },
+  {
+    time: "Colación",
+    title: "Colación",
+    options: [
+      {
+        id: "colacion1",
+        name: "Papaya",
+        ingredients: [{ name: "Papaya", amount: "1 taza" }],
+      },
+      {
+        id: "colacion2",
+        name: "Naranjas",
+        ingredients: [{ name: "Naranja", amount: "2 piezas medianas" }],
+      },
+      {
+        id: "colacion3",
+        name: "Manzana",
+        ingredients: [{ name: "Manzana", amount: "1 pieza" }],
+      },
+      {
+        id: "colacion4",
+        name: "Guayabas",
+        ingredients: [{ name: "Guayaba", amount: "3 piezas pequeñas" }],
+      },
+    ],
+  },
+  {
+    time: "Comida 3:00 pm",
+    title: "Comida",
+    options: [
+      {
+        id: "comida1",
+        name: "Ensalada de atún",
+        ingredients: [
+          { name: "Atún en agua (lata)", amount: "1 sobre (75 g)" },
+          { name: "Lechuga", amount: "al gusto" },
+          { name: "Zanahoria", amount: "1 pieza" },
+          { name: "Jitomate", amount: "1 pieza" },
+          { name: "Mayonesa", amount: "2 cucharaditas" },
+          { name: "Tostadas horneadas", amount: "2 piezas" },
+          { name: "Pepino", amount: "1 ½ tazas" },
+        ],
+      },
+      {
+        id: "comida2",
+        name: "Bistec asado",
+        ingredients: [
+          { name: "Bistec de res", amount: "120 g" },
+          { name: "Tortillas de maíz", amount: "1 pieza" },
+          { name: "Frijoles de la olla", amount: "½ taza" },
+          { name: "Aguacate", amount: "⅓ pieza" },
+          { name: "Nopales", amount: "1 taza" },
+        ],
+      },
+      {
+        id: "comida3",
+        name: "Pescado empapelado",
+        ingredients: [
+          { name: "Filete de tilapia", amount: "120 g" },
+          { name: "Pimiento morrón", amount: "½ pieza" },
+          { name: "Jitomate", amount: "1 pieza" },
+          { name: "Cebolla", amount: "½ pieza" },
+          { name: "Zanahoria", amount: "1 pieza" },
+          { name: "Chayote", amount: "½ pieza" },
+          { name: "Calabacita", amount: "1 pieza" },
+          { name: "Espinacas", amount: "1 puñado" },
+          { name: "Aceite de oliva", amount: "1 cucharada" },
+          { name: "Ajo en polvo", amount: "al gusto" },
+          { name: "Sal", amount: "al gusto" },
+          { name: "Pimienta", amount: "al gusto" },
+          { name: "Aguacate", amount: "⅓ pieza" },
+          { name: "Arroz cocido", amount: "½ taza" },
+          { name: "Tortillas de maíz", amount: "1 pieza" },
+        ],
+      },
+      {
+        id: "comida4",
+        name: "Caldo de pollo",
+        ingredients: [
+          { name: "Pollo (pieza)", amount: "1 pieza (~120 g)" },
+          { name: "Verduras para caldo (calabaza, zanahoria, chayote)", amount: "al gusto" },
+          { name: "Tortillas de maíz", amount: "1 pieza" },
+          { name: "Arroz cocido", amount: "½ taza" },
+          { name: "Jícama", amount: "1 ½ tazas" },
+        ],
+      },
+    ],
+  },
+  {
+    time: "Colación opcional 6:00 pm",
+    title: "Colación opcional",
+    options: [
+      {
+        id: "colop1",
+        name: "Galleta de arroz con crema de cacahuate",
+        ingredients: [
+          { name: "Galletas de arroz", amount: "1 pieza" },
+          { name: "Crema de cacahuate", amount: "2 cucharaditas" },
+        ],
+      },
+      {
+        id: "colop2",
+        name: "Barra Stila Fit Quaker chocolate",
+        ingredients: [{ name: "Barra Stila Fit Quaker chocolate", amount: "1 pieza (23 g)" }],
+      },
+    ],
+  },
+  {
+    time: "Cena 8:30 pm",
+    title: "Cena",
+    options: [
+      {
+        id: "cena1",
+        name: "Yogurt con fruta, chía y almendras",
+        ingredients: [
+          { name: "Yogurt Chobani griego", amount: "¾ taza" },
+          { name: "Fresas", amount: "1 taza" },
+          { name: "Chía", amount: "2 cucharadas" },
+          { name: "Almendras", amount: "2 cucharadas" },
+          { name: "Gelatina light (polvo)", amount: "1 taza preparada" },
+          { name: "Galletas de arroz", amount: "1 pieza" },
+        ],
+      },
+      {
+        id: "cena2",
+        name: "Smoothie de mango",
+        ingredients: [
+          { name: "Leche Lala 100", amount: "1 taza" },
+          { name: "Mango", amount: "½ taza" },
+          { name: "Avena", amount: "2 cucharadas" },
+          { name: "Pan tostado", amount: "1 rebanada" },
+          { name: "Crema de cacahuate", amount: "2 cucharaditas" },
+        ],
+      },
+      {
+        id: "cena3",
+        name: "Cereal con leche",
+        ingredients: [
+          { name: "Cereal Corn Flakes / Fitness / Special K", amount: "¾ taza" },
+          { name: "Leche Lala 100", amount: "1 taza" },
+          { name: "Plátano", amount: "½ pieza" },
+          { name: "Gelatina light (polvo)", amount: "½ taza preparada" },
+        ],
+      },
+      {
+        id: "cena4",
+        name: "Quesadillas de nopales",
+        ingredients: [
+          { name: "Tortillas de maíz", amount: "2 piezas" },
+          { name: "Queso Oaxaca light o panela", amount: "80 g" },
+          { name: "Aguacate", amount: "⅓ pieza" },
+          { name: "Nopales", amount: "al gusto" },
+          { name: "Gelatina light (polvo)", amount: "½ taza preparada" },
+        ],
+      },
+    ],
+  },
+];
+
+export default menuData;
